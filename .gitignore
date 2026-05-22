@@ -1,0 +1,32 @@
+# Environment — never commit real keys
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Uploads and temp files
+uploads/
+*.pdf
+
+# uv — keep .python-version ignored but track uv.lock
+.python-version
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
